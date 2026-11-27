@@ -205,7 +205,6 @@ public class BigramModel {
         if (words.length == 1){
             return (getWordIndex(words[0]) != ELEMENT_NOT_FOUND);
             }
-        }
         for (int i = 0; i < words.length - 1; i++){
             if(getBigramCount(words[i], words[i+1]) == 0){
                 return false;
